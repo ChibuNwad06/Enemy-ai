@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 4dde19150af9e2e408eee79bdad1dbd1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1217565860191946704
+    second: spritesheet-clear_0
+  - first:
+      213: 4584868670068734867
+    second: spritesheet-clear_1
+  - first:
+      213: -1960260479725525991
+    second: spritesheet-clear_2
+  - first:
+      213: -2731580709235932488
+    second: spritesheet-clear_3
+  - first:
+      213: -581648943707808981
+    second: spritesheet-clear_4
+  - first:
+      213: 3904890467710317019
+    second: spritesheet-clear_5
+  - first:
+      213: -4432346303241686273
+    second: spritesheet-clear_6
+  - first:
+      213: 651551156883694434
+    second: spritesheet-clear_7
+  - first:
+      213: 4514558123599379675
+    second: spritesheet-clear_8
+  - first:
+      213: 624404884752630118
+    second: spritesheet-clear_9
+  - first:
+      213: -6125015205957228905
+    second: spritesheet-clear_10
+  - first:
+      213: 7986645984053588941
+    second: spritesheet-clear_11
+  - first:
+      213: 2082465536856454770
+    second: spritesheet-clear_12
+  - first:
+      213: 6849416437855213348
+    second: spritesheet-clear_13
+  - first:
+      213: 3540573613809133043
+    second: spritesheet-clear_14
+  - first:
+      213: -8448921904389800377
+    second: spritesheet-clear_15
+  - first:
+      213: -8694213113357672044
+    second: spritesheet-clear_16
+  - first:
+      213: -9204579691461629407
+    second: spritesheet-clear_17
+  - first:
+      213: 8112586087889122348
+    second: spritesheet-clear_18
+  - first:
+      213: -4411017729793487572
+    second: spritesheet-clear_19
+  - first:
+      213: 2743665633640351507
+    second: spritesheet-clear_20
+  - first:
+      213: -7264876196832272758
+    second: spritesheet-clear_21
+  - first:
+      213: -721769315451187836
+    second: spritesheet-clear_22
+  - first:
+      213: -5911340313574359602
+    second: spritesheet-clear_23
+  - first:
+      213: 2315257230749904060
+    second: spritesheet-clear_24
+  - first:
+      213: -3476219701859844987
+    second: spritesheet-clear_25
+  - first:
+      213: -8031043690461309580
+    second: spritesheet-clear_26
+  - first:
+      213: 812572346358934728
+    second: spritesheet-clear_27
+  - first:
+      213: 3033002812411361993
+    second: spritesheet-clear_28
+  - first:
+      213: 4432879073121755445
+    second: spritesheet-clear_29
+  - first:
+      213: 3478563555034007789
+    second: spritesheet-clear_30
+  - first:
+      213: -2676953248357140001
+    second: spritesheet-clear_31
+  - first:
+      213: 5019596743275487748
+    second: spritesheet-clear_32
+  - first:
+      213: -987083793449459323
+    second: spritesheet-clear_33
+  - first:
+      213: 3548756746221427367
+    second: spritesheet-clear_34
+  - first:
+      213: -5028521249842454822
+    second: spritesheet-clear_35
+  - first:
+      213: 4762487059647480645
+    second: spritesheet-clear_36
+  - first:
+      213: 6760518456844904786
+    second: spritesheet-clear_37
+  - first:
+      213: 8625916365208605475
+    second: spritesheet-clear_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spritesheet-clear_0
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 2084
+        width: 142
+        height: 450
+      alignment: 9
+      pivot: {x: 0.49999958, y: 0.48246148}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7426be2b9a5e010800000000000000
+      internalID: 1217565860191946704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_1
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 2092
+        width: 143
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bb34583c9b0af30800000000000000
+      internalID: 4584868670068734867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_2
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 2077
+        width: 216
+        height: 465
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91429b6ca71cbc4e0800000000000000
+      internalID: -1960260479725525991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_3
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 2077
+        width: 201
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2cea641d9771ad0800000000000000
+      internalID: -2731580709235932488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_4
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 2077
+        width: 268
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b905e0e519de7f0800000000000000
+      internalID: -581648943707808981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_5
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 2073
+        width: 165
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1beaef035f03630800000000000000
+      internalID: 3904890467710317019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_6
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 2062
+        width: 305
+        height: 465
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff273c155842d72c0800000000000000
+      internalID: -4432346303241686273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_7
+      rect:
+        serializedVersion: 2
+        x: 2397
+        y: 2062
+        width: 194
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2632c0b3356ca0900800000000000000
+      internalID: 651551156883694434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_8
+      rect:
+        serializedVersion: 2
+        x: 2636
+        y: 2062
+        width: 400
+        height: 389
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcbefab1bee6ae30800000000000000
+      internalID: 4514558123599379675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_9
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2092
+        width: 400
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66103b73fe45aa800800000000000000
+      internalID: 624404884752630118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_10
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1536
+        width: 142
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796ad053f139ffaa0800000000000000
+      internalID: -6125015205957228905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_11
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1548
+        width: 142
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3705a153446de60800000000000000
+      internalID: 7986645984053588941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_12
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1548
+        width: 216
+        height: 465
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27672555f5766ec10800000000000000
+      internalID: 2082465536856454770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_13
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1548
+        width: 201
+        height: 451
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427d411e5f30e0f50800000000000000
+      internalID: 6849416437855213348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_14
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 1548
+        width: 267
+        height: 451
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5e63861f4a22130800000000000000
+      internalID: 3540573613809133043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_15
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1528
+        width: 164
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e34d1da466fba80800000000000000
+      internalID: -8448921904389800377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_16
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 1520
+        width: 305
+        height: 465
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491e5c0cc33f75780800000000000000
+      internalID: -8694213113357672044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_17
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 1492
+        width: 194
+        height: 451
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12aa7afd983c24080800000000000000
+      internalID: -9204579691461629407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_18
+      rect:
+        serializedVersion: 2
+        x: 2604
+        y: 1579
+        width: 399
+        height: 388
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24386a8012b59070800000000000000
+      internalID: 8112586087889122348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_19
+      rect:
+        serializedVersion: 2
+        x: 3082
+        y: 1572
+        width: 401
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d85bdcebae8c2c0800000000000000
+      internalID: -4411017729793487572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_20
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 958
+        width: 451
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31784937b55731620800000000000000
+      internalID: 2743665633640351507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_21
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 1037
+        width: 450
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e1f960799fd2b90800000000000000
+      internalID: -7264876196832272758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_22
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 940
+        width: 465
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d41c6b1a2cbf5f0800000000000000
+      internalID: -721769315451187836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_23
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 1023
+        width: 450
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd34feed43b6fda0800000000000000
+      internalID: -5911340313574359602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_24
+      rect:
+        serializedVersion: 2
+        x: 2636
+        y: 882
+        width: 388
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbca0824f22712020800000000000000
+      internalID: 2315257230749904060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_25
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 824
+        width: 362
+        height: 401
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cfd65599cf1cfc0800000000000000
+      internalID: -3476219701859844987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_26
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 763
+        width: 451
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475596650500c8090800000000000000
+      internalID: -8031043690461309580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_27
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 751
+        width: 451
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cca70b6e36d64b00800000000000000
+      internalID: 812572346358934728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_28
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 710
+        width: 466
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca3a840df3671a20800000000000000
+      internalID: 3033002812411361993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_29
+      rect:
+        serializedVersion: 2
+        x: 2188
+        y: 724
+        width: 450
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5316fa5d700c48d30800000000000000
+      internalID: 4432879073121755445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_30
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 391
+        width: 450
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de80c628f17564030800000000000000
+      internalID: 3478563555034007789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_31
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 380
+        width: 465
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd93857243d89dad0800000000000000
+      internalID: -2676953248357140001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_32
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 391
+        width: 882
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402a4ae94a039a540800000000000000
+      internalID: 5019596743275487748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_33
+      rect:
+        serializedVersion: 2
+        x: 2666
+        y: 241
+        width: 389
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58166e7058c2d42f0800000000000000
+      internalID: -987083793449459323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_34
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 249
+        width: 362
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa9cc46577bf3130800000000000000
+      internalID: 3548756746221427367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_35
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 101
+        width: 450
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade13a5c09a173ab0800000000000000
+      internalID: -5028521249842454822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_36
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 101
+        width: 450
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543cead7fb0c71240800000000000000
+      internalID: 4762487059647480645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_37
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 49
+        width: 465
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25966bdb7bf22dd50800000000000000
+      internalID: 6760518456844904786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet-clear_38
+      rect:
+        serializedVersion: 2
+        x: 2517
+        y: 49
+        width: 451
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323dc7a6b3965b770800000000000000
+      internalID: 8625916365208605475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a8e266be0a1f38c40aeb7943f942dd09
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spritesheet-clear_0: 1217565860191946704
+      spritesheet-clear_1: 4584868670068734867
+      spritesheet-clear_10: -6125015205957228905
+      spritesheet-clear_11: 7986645984053588941
+      spritesheet-clear_12: 2082465536856454770
+      spritesheet-clear_13: 6849416437855213348
+      spritesheet-clear_14: 3540573613809133043
+      spritesheet-clear_15: -8448921904389800377
+      spritesheet-clear_16: -8694213113357672044
+      spritesheet-clear_17: -9204579691461629407
+      spritesheet-clear_18: 8112586087889122348
+      spritesheet-clear_19: -4411017729793487572
+      spritesheet-clear_2: -1960260479725525991
+      spritesheet-clear_20: 2743665633640351507
+      spritesheet-clear_21: -7264876196832272758
+      spritesheet-clear_22: -721769315451187836
+      spritesheet-clear_23: -5911340313574359602
+      spritesheet-clear_24: 2315257230749904060
+      spritesheet-clear_25: -3476219701859844987
+      spritesheet-clear_26: -8031043690461309580
+      spritesheet-clear_27: 812572346358934728
+      spritesheet-clear_28: 3033002812411361993
+      spritesheet-clear_29: 4432879073121755445
+      spritesheet-clear_3: -2731580709235932488
+      spritesheet-clear_30: 3478563555034007789
+      spritesheet-clear_31: -2676953248357140001
+      spritesheet-clear_32: 5019596743275487748
+      spritesheet-clear_33: -987083793449459323
+      spritesheet-clear_34: 3548756746221427367
+      spritesheet-clear_35: -5028521249842454822
+      spritesheet-clear_36: 4762487059647480645
+      spritesheet-clear_37: 6760518456844904786
+      spritesheet-clear_38: 8625916365208605475
+      spritesheet-clear_4: -581648943707808981
+      spritesheet-clear_5: 3904890467710317019
+      spritesheet-clear_6: -4432346303241686273
+      spritesheet-clear_7: 651551156883694434
+      spritesheet-clear_8: 4514558123599379675
+      spritesheet-clear_9: 624404884752630118
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
